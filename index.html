@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Unax Aller — Desarrollador Web · Negocios & IA</title>
-<meta name="description" content="Unax Aller Fernández. Desarrollador web freelance: webs para negocios y desarrollo asistido por IA. País Vasco · Navarra · Madrid.">
+<title>Unax Aller — Fundador de Stepyra · Desarrollador Web & IA</title>
+<meta name="description" content="Unax Aller Fernández. Fundador y CEO de Stepyra y desarrollador web freelance: webs para negocios e IA aplicada. País Vasco · Navarra · Madrid.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='800' fill='%23FFFFFF' text-anchor='middle'%3EU.%3C/text%3E%3C/svg%3E">
-<meta property="og:title" content="Unax Aller — Desarrollador Web · Negocios & IA">
-<meta property="og:description" content="Webs para negocios y desarrollo asistido por IA: diseño, desarrollo, SEO y mantenimiento con trato directo. País Vasco · Navarra · Madrid.">
+<meta property="og:title" content="Unax Aller — Fundador de Stepyra · Desarrollador Web & IA">
+<meta property="og:description" content="Fundador y CEO de Stepyra. Webs para negocios y desarrollo asistido por IA: diseño, desarrollo, SEO y mantenimiento con trato directo.">
 <meta property="og:url" content="https://unaxaller.cloud">
 <meta property="og:image" content="https://unaxaller.cloud/assets/unax.jpg">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0A">
@@ -167,7 +167,7 @@ h1 .l:nth-child(2)>span{animation-delay:.12s}
 @keyframes line-up{to{transform:none}}
 h1 .dot{
   font-style:normal;color:var(--pop);display:inline-block;
-  animation:dot-pop .55s cubic-bezier(.3,1.6,.4,1) .7s backwards;
+  animation:dot-pop .55s cubic-bezier(.16,1,.3,1) .7s backwards;
 }
 @keyframes dot-pop{from{transform:scale(0)}to{transform:scale(1)}}
 
@@ -201,12 +201,13 @@ h1 .dot{
   padding-block:clamp(8px,1.3vh,16px);
   font-size:clamp(16px,min(1.75vw,2.9vh),25px);font-weight:600;letter-spacing:-.015em;
   animation:fade-up .7s var(--ease) var(--d) both;
-  transition:color .18s,padding-left .25s var(--ease),background .3s;
+  transition:color .18s,background .3s;
 }
 .link:nth-child(1){--d:.45s}
 .link:nth-child(2){--d:.55s}
 .link:nth-child(3){--d:.65s}
 .link:nth-child(4){--d:.75s}
+.link:nth-child(5){--d:.85s}
 .link::before{
   content:"";position:absolute;left:0;top:0;height:1px;width:100%;
   background:var(--line);
@@ -230,7 +231,7 @@ h1 .dot{
   transition:transform .25s var(--ease),color .18s;
 }
 .link:hover{
-  color:var(--accent);padding-left:10px;
+  color:var(--accent);
   background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 9%,transparent),transparent 62%);
 }
 .link:hover .arrow{color:var(--accent);transform:translateX(6px)}
@@ -328,10 +329,11 @@ h1 .dot{
 
     <section class="intro">
       <h1><span class="l"><span>Unax</span></span><span class="l"><span>Aller<i class="dot">.</i></span></span></h1>
-      <p class="role"><strong>Desarrollador web freelance.</strong> Webs para negocios, con IA y trato directo.</p>
+      <p class="role"><strong>Fundador &amp; CEO de Stepyra.</strong> Desarrollador web freelance: webs para negocios, con IA y trato directo.</p>
 
       <nav class="links" aria-label="Enlaces principales">
         <a class="link cv" href="CV-Unax-Aller.pdf" target="_blank" rel="noopener">Ver mi CV<span class="arrow">→</span></a>
+        <a class="link" href="https://stepyra.com" target="_blank" rel="noopener"><span class="lab">stepyra.com<em>planos técnicos automáticos con IA</em></span><span class="arrow">→</span></a>
         <a class="link" href="https://unaxaller.com" target="_blank" rel="noopener"><span class="lab">unaxaller.com<em>portfolio · casos reales</em></span><span class="arrow">→</span></a>
         <a class="link" href="https://linkedin.com/in/unax-aller" target="_blank" rel="noopener">LinkedIn<span class="arrow">→</span></a>
         <a class="link" href="https://github.com/AllerSec" target="_blank" rel="noopener">GitHub<span class="arrow">→</span></a>
@@ -372,7 +374,7 @@ h1 .dot{
   "@context": "https://schema.org",
   "@type": "Person",
   "name": "Unax Aller Fernández",
-  "jobTitle": "Desarrollador Web — Webs para Negocios & Desarrollo Asistido por IA",
+  "jobTitle": "Fundador & CEO de Stepyra · Desarrollador Web & IA Aplicada",
   "url": "https://unaxaller.cloud",
   "image": "https://unaxaller.cloud/assets/unax.jpg",
   "email": "mailto:contacto@unaxaller.com",
@@ -380,7 +382,8 @@ h1 .dot{
   "sameAs": [
     "https://github.com/AllerSec",
     "https://linkedin.com/in/unax-aller",
-    "https://unaxaller.com"
+    "https://unaxaller.com",
+    "https://stepyra.com"
   ],
   "address": [
     {"@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES"},

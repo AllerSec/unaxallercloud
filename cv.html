@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CV — Unax Aller Fernández</title>
-<meta name="description" content="Currículum de Unax Aller Fernández: desarrollador web freelance, webs para negocios y desarrollo asistido por IA. Experiencia, proyectos, formación e idiomas.">
+<meta name="description" content="Currículum de Unax Aller Fernández: fundador y CEO de Stepyra, desarrollador web freelance y desarrollo asistido por IA. Experiencia, proyectos, formación e idiomas.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0A'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='800' fill='%23FFFFFF' text-anchor='middle'%3EU.%3C/text%3E%3C/svg%3E">
 <meta name="robots" content="noindex">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0A0A0A">
@@ -114,9 +114,9 @@ ul.bullets li::before{
 .proj-grid a{
   display:flex;justify-content:space-between;align-items:baseline;gap:10px;
   padding:5px 0;font-size:14.5px;font-weight:600;
-  transition:color .18s,padding-left .22s var(--ease);
+  transition:color .18s,transform .22s var(--ease);
 }
-.proj-grid a:hover{padding-left:6px}
+.proj-grid a:hover{transform:translateX(6px)}
 .proj-grid a small{font-weight:400;font-size:12.5px;color:var(--muted);text-align:right}
 .note{font-size:13.5px;color:var(--muted);margin-top:10px}
 .note a{color:var(--accent);font-weight:500}
@@ -175,7 +175,7 @@ ul.bullets li::before{
 
   <header class="id">
     <h1>Unax Aller Fernández</h1>
-    <p class="title">Desarrollador Web · Webs para Negocios &amp; Desarrollo Asistido por IA</p>
+    <p class="title">Fundador &amp; CEO de Stepyra · Desarrollador Web &amp; IA Aplicada</p>
     <p class="contact">
       <span>Madrid / País Vasco</span><span>·</span>
       <a href="tel:+34620909916">+34 620 909 916</a><span>·</span>
@@ -188,12 +188,23 @@ ul.bullets li::before{
 
   <section class="sec">
     <h2>Perfil profesional</h2>
-    <p>Estudiante de cuarto curso de Ingeniería Informática (nota media 8,3/10) y desarrollador web freelance. Diseño, desarrollo y mantengo páginas web para negocios y empresas locales del País Vasco y Navarra (clínicas, farmacias, ópticas, talleres, industria B2B), gestionando cada proyecto de principio a fin: de la primera reunión con el cliente al diseño, el desarrollo, el SEO y el mantenimiento posterior, siempre con trato directo y sin intermediarios.</p>
-    <p>Trabajo con un enfoque de desarrollo asistido por IA (Claude, Claude Code) para acelerar la entrega manteniendo la calidad, con obsesión por el detalle y por que la web se sienta cuidada al entrar. Priorizo los resultados sobre los tecnicismos: webs rápidas, optimizadas para móvil y pensadas para que el cliente encuentre y llame al negocio. Formación multicultural (escolarizado en Francia, Erasmus y experiencia laboral en EE.UU.).</p>
+    <p>Estudiante de cuarto curso de Ingeniería Informática (nota media 8,3/10), fundador y CEO de <a href="https://stepyra.com" target="_blank" rel="noopener">Stepyra</a> y desarrollador web freelance con nueve webs en producción para negocios reales. En Stepyra he construido un motor que genera planos técnicos preliminares (PDF/DXF) a partir de archivos STEP mediante Python, procesamiento geométrico 3D y un sistema multiagente de IA que compara los planos generados con planos profesionales para detectar errores y mejorar automáticamente la calidad documental.</p>
+    <p>Trabajo con un flujo de desarrollo asistido por IA (Claude, Claude Code) que me permite entregar rápido sin sacrificar calidad, y estoy acostumbrado a responsabilizarme de un producto de principio a fin: requisitos, desarrollo, despliegue, cliente y mantenimiento. Busco unas prácticas donde aportar esa autonomía desde el primer día. Formación multicultural: escolarizado en Francia, Erasmus en República Checa y experiencia laboral en EE.UU.</p>
   </section>
 
   <section class="sec">
     <h2>Experiencia</h2>
+    <div class="job">
+      <h3>Fundador &amp; CEO</h3>
+      <p class="sub"><a href="https://stepyra.com" target="_blank" rel="noopener">Stepyra — stepyra.com</a> · Remoto · 2026 – actualidad</p>
+      <ul class="bullets">
+        <li>Fundé Stepyra, un software para oficinas técnicas y talleres que genera planos técnicos preliminares (PDF y DXF) directamente desde archivos STEP, listos para revisión técnica bajo normativa ISO/EN/DIN.</li>
+        <li>Desarrollé el motor en Python con procesamiento geométrico 3D (FreeCAD como núcleo aislado): vistas ortográficas, acotación automática, secciones con rayado ISO, tablas de taladrado y cajetines ISO 7200.</li>
+        <li>Diseñé un sistema multiagente con IA que compara los planos generados con planos profesionales para detectar errores de cotas, vistas, secciones y legibilidad, dentro de un ciclo automático de mejora: analizar, comparar, corregir código, regenerar y validar.</li>
+        <li>Implementé validaciones estrictas para no inventar información de fabricación ausente del modelo 3D; corpus interno auditado de 350 planos y más de 18.000 cotas publicadas sin errores de generación.</li>
+        <li>Llevo también producto y negocio: web, modelo de licencias, soporte, procesamiento 100% local y modo batch por CLI para procesar carpetas completas de forma desatendida.</li>
+      </ul>
+    </div>
     <div class="job">
       <h3>Desarrollador Web Freelance (Autónomo)</h3>
       <p class="sub">Unax Aller — Diseño y Desarrollo Web · Remoto / País Vasco · mar. 2026 – actualidad</p>
@@ -229,6 +240,7 @@ ul.bullets li::before{
   <section class="sec">
     <h2>Proyectos destacados</h2>
     <div class="proj-grid">
+      <a href="https://stepyra.com" target="_blank" rel="noopener">stepyra.com <small>planos técnicos automáticos desde STEP · Python + IA</small></a>
       <a href="https://unaxaller.com" target="_blank" rel="noopener">unaxaller.com <small>web profesional y portfolio</small></a>
       <a href="https://unaxaller.cloud">unaxaller.cloud <small>tarjeta de presentación digital</small></a>
       <a href="https://boralan.eus" target="_blank" rel="noopener">boralan.eus <small>corporativa multilingüe · Navarra</small></a>
@@ -237,6 +249,9 @@ ul.bullets li::before{
       <a href="https://motosarretxe.com" target="_blank" rel="noopener">motosarretxe.com <small>catálogo + SEO local · Irún</small></a>
       <a href="https://anakaoptica.com" target="_blank" rel="noopener">anakaoptica.com <small>óptica, galería y cita online · Irún</small></a>
       <a href="https://farmaciafernandezbera.com" target="_blank" rel="noopener">farmaciafernandezbera.com <small>farmacia, SEO local · Bera</small></a>
+      <a href="https://errekalderestaurante.com" target="_blank" rel="noopener">errekalderestaurante.com <small>bar-restaurante, carta y reservas · Bera</small></a>
+      <a href="https://sarakafetegia.com" target="_blank" rel="noopener">sarakafetegia.com <small>cafetería local · Bera</small></a>
+      <a href="https://goxunekafetegia.com" target="_blank" rel="noopener">goxunekafetegia.com <small>panadería-cafetería · Bera</small></a>
     </div>
     <p class="note">Portfolio completo y casos reales en <a href="https://unaxaller.com" target="_blank" rel="noopener">unaxaller.com</a></p>
   </section>
@@ -251,6 +266,15 @@ ul.bullets li::before{
           <li>Diseño responsive <b>mobile-first</b></li>
           <li><b>SEO técnico</b></li>
           <li>Optimización de rendimiento y experiencia de usuario</li>
+        </ul>
+      </div>
+      <div class="group">
+        <h3>Python e IA aplicada</h3>
+        <ul>
+          <li><b>Python</b> · procesamiento geométrico 3D (<b>FreeCAD</b>)</li>
+          <li>Generación <b>DXF/PDF</b> · normativa ISO de dibujo técnico</li>
+          <li>Sistemas <b>multiagente con LLMs</b></li>
+          <li>Validación automática de resultados</li>
         </ul>
       </div>
       <div class="group">
